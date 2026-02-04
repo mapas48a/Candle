@@ -45,16 +45,16 @@
       <Directory Id="AppMenuFolder" Name="Candle"/>
     </StandardDirectory>
 
-    <Icon Id="AppIcon" SourceFile="..\..\src\candle\images\candle.ico" />
+    <Icon Id="AppIcon" SourceFile="..\..\src\candle\images\SM-Controller.ico" />
 
     <Property Id="ARPPRODUCTICON" Value="AppIcon" />
 
     <Component Id="StartMenuShortcut" Guid="DCD30340-541C-4CF1-979A-A6FDEB3089AA">
       <Shortcut Id="StartMenuCandle"
                 Directory="AppMenuFolder"
-                Name="Candle"
-                Description="Candle - G-code sender"
-                Target="[INSTALLFOLDER]candle.exe"
+                Name="SM-Controller"
+                Description="SM-Controller - G-code sender"
+                Target="[INSTALLFOLDER]SM-Controller.exe"
                 WorkingDirectory="INSTALLFOLDER"
                 Icon="AppIcon" />
     

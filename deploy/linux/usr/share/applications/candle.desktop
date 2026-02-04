@@ -1,6 +1,6 @@
 [Desktop Entry]
-Name=Candle
-Exec=env QT_QPA_PLATFORM=xcb /usr/bin/candle
-Icon=/usr/share/pixmaps/candle.ico
+Name=SM-Controller
+Exec=env QT_QPA_PLATFORM=xcb /usr/bin/SM-Controller
+Icon=/usr/share/pixmaps/SM-Controller.ico
 Type=Application
 Categories=Electronics;Engineering;

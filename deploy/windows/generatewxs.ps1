@@ -1,11 +1,11 @@
 param(
     [Parameter(Mandatory)][string]$SourceDir,
     [Parameter(Mandatory)][string]$WxsOut,
-    [string]$ProductName    = "Candle",
+    [string]$ProductName    = "SM-Controller",
     [string]$Manufacturer   = "Denvi",
     [string]$UpgradeCode    = "A53DFAC8-5BB4-40C0-9C29-BB5D640D9968",
-    [string]$StartMenuName  = "Candle",
-    [string]$IconFile       = "..\..\src\candle\images\candle.ico"
+    [string]$StartMenuName  = "SM-Controller",
+    [string]$IconFile       = "..\..\src\candle\images\SM-Controller.ico"
 )
 
 $SourceDir = $SourceDir.TrimEnd('\','/')
@@ -124,9 +124,9 @@ $dirXml
     <Component Id="StartMenuShortcut" Guid="$shortcutGuid">
       <Shortcut Id="StartMenuCandle"
                 Directory="AppMenuFolder"
-                Name="Candle"
-                Description="Candle - G-code sender"
-                Target="[INSTALLFOLDER]candle.exe"
+                Name="SM-Controller"
+                Description="SM-Controller - G-code sender"
+                Target="[INSTALLFOLDER]SM-Controller.exe"
                 WorkingDirectory="INSTALLFOLDER"
                 Icon="AppIcon" />
     
